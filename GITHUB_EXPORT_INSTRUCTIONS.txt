@@ -1,0 +1,59 @@
+GITHUB EXPORT INSTRUCTIONS
+=========================
+
+If you're seeing this, it means we need to manually complete the GitHub export process.
+
+EASY STEP-BY-STEP INSTRUCTIONS:
+
+1. CREATE A GITHUB REPOSITORY
+   ==========================
+   a. Go to https://github.com/new
+   b. Sign in to your GitHub account (or create one)
+   c. Name your repository: "chaac-snacks"
+   d. Set it as Public or Private (your choice)
+   e. IMPORTANT: DO NOT check any boxes (no README, no .gitignore, no license)
+   f. Click "Create repository"
+
+2. GET YOUR REPOSITORY URL
+   ========================
+   After creating the repository, you'll see a page with setup instructions.
+   Copy the HTTPS URL that looks like this:
+   https://github.com/YOUR_USERNAME/chaac-snacks.git
+
+3. RUN THE EXPORT SCRIPT
+   ======================
+   Double-click on ONE of these files:
+   - full-git-reset-and-export.bat (for Windows Command Prompt)
+   - full-git-reset-and-export.ps1 (for PowerShell - right click and "Run with PowerShell")
+
+4. FOLLOW THE PROMPTS
+   ===================
+   a. The script will completely reset and reinitialize the Git repository
+   b. When prompted, paste the GitHub repository URL you copied in step 2
+   c. The script will push everything to GitHub
+
+5. IF THE SCRIPT ASKS YOU TO PUSH MANUALLY
+   ========================================
+   If for any reason the script can't push automatically, do this:
+   
+   a. Open Command Prompt (cmd)
+   b. Navigate to the project folder:
+      cd "c:\Users\globe\OneDrive\Desktop\ChaacSnacks\ChaacSnacks"
+   
+   c. Run these commands one by one:
+      git remote add origin YOUR_GITHUB_URL_HERE
+      git push -u origin main
+
+TROUBLESHOOTING
+==============
+
+If you get authentication errors:
+1. Use GitHub CLI: https://cli.github.com/
+2. Or create a Personal Access Token: https://github.com/settings/tokens
+
+If you get "repository not found" errors:
+1. Make sure you created the repository on GitHub first
+2. Make sure you copied the correct URL
+3. Make sure the repository is empty (no README, .gitignore, or license)
+
+Need help? Contact support@github.com or reply to this conversation with the exact error message.
